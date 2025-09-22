@@ -440,23 +440,23 @@ new Paragraph({
             {loading ? "Enregistrement..." : "Envoyer"}
           </button>
 
-          <button
+         {/* <button
             type="button"
             onClick={generateRensPaieWord}
             className={styles.printBtn}
             disabled={loading}
           >
             Rens. Paie
-          </button>
+          </button>*/}
 
-          <button
+          {/* <button
             type="button"
             onClick={printNotifEmbauche}
             className={styles.printBtn}
             disabled={loading}
           >
             Notif. Embauche
-          </button>
+          </button> */}
           {/* <button
             type="button"
             onClick={printContrat}

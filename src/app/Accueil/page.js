@@ -27,7 +27,7 @@ export default function Accueil() {
       <Header />
 
       <section className={styles.menu}>
-        <Link href="/" className={styles.link}>** MENU GENERAL **</Link>
+        <Link href="#/" className={styles.link}>** MENU GENERAL **</Link>
         <Link href="./Gestion_Conges" className={styles.link}>GESTION DES CONGES</Link>
         <Link href="./Gestion_Contrats" className={styles.link}>GESTION DES CONTRATS</Link>
         <button onClick={() => {

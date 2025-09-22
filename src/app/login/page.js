@@ -93,14 +93,15 @@ export default function Login() {
             onChange={(e) => setPassword(e.target.value)}
             required
           />
-<p className={styles.switchText}><Link href="/Renitialisation" className={styles.switchLink}>Mot de passe oublié</Link></p>
-          <button type="submit" className={styles.button}>Se connecter</button>
+{/*<p className={styles.switchText}><Link href="/Renitialisation" className={styles.switchLink}>Mot de passe oublié</Link></p>
+         */} <button type="submit" className={styles.button}>Se connecter</button>
         </form>
 
-        <p className={styles.switchText}>
+        {/*<p className={styles.switchText}>
           Pas de compte ?{' '}
           <Link href="/Register" className={styles.switchLink}>Inscrivez-vous ici</Link>
         </p>
+        */}
       </section>
 
       <footer className={styles.loginFooter}>
